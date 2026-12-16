@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { SALON_INFO } from "../data/salonData";
-import { LotusEmblem, InstagramIcon } from "./IndianMotifs";
+import { InstagramIcon } from "./IndianMotifs";
 
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
@@ -30,14 +30,14 @@ export default function Navbar() {
           : "bg-[#181012]/90 backdrop-blur-sm border-b border-[#D4A359]/25"
       }`}
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 h-18 sm:h-24 flex items-center justify-between">
         {/* Brand */}
         <a
           href="#home"
-          className="flex items-center gap-3 group focus:outline-none"
+          className="flex items-center gap-3.5 group focus:outline-none"
           aria-label={SALON_INFO.name}
         >
-          <div className="w-10 h-10 rounded-full overflow-hidden border border-[#D4A359]/60 shadow-sm shrink-0 bg-[#24171A]">
+          <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-full overflow-hidden border-2 border-[#D4A359]/80 shadow-[0_0_18px_rgba(212,163,89,0.35)] shrink-0 bg-[#24171A] group-hover:scale-105 transition-transform">
             <img
               src="/images/blush-logo.jpg"
               alt="Blush Beauty Salon logo"
@@ -45,10 +45,10 @@ export default function Navbar() {
             />
           </div>
           <div className="flex flex-col leading-none">
-            <span className="font-serif-display text-lg sm:text-xl font-semibold tracking-[0.16em] text-[#E8C482]">
-              BLUSH
+            <span className="font-logo-script text-3xl sm:text-4xl text-gold-luminous drop-shadow-[0_2px_6px_rgba(0,0,0,0.5)] pr-1">
+              Blush
             </span>
-            <span className="text-[9px] sm:text-[10px] tracking-[0.28em] uppercase text-[#F3D5DB]/85 font-medium mt-0.5">
+            <span className="font-royal-crest text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#E8C482] font-semibold -mt-0.5">
               Beauty Salon
             </span>
           </div>

@@ -1,7 +1,7 @@
 import React from "react";
 import { Phone, MapPin } from "lucide-react";
 import { SALON_INFO } from "../data/salonData";
-import { LotusEmblem, InstagramIcon } from "./IndianMotifs";
+import { InstagramIcon } from "./IndianMotifs";
 
 export default function Footer() {
   return (
@@ -10,13 +10,24 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-center md:items-start justify-between gap-8 pb-10 border-b border-white/15 text-center md:text-left">
           {/* Logo & Tagline */}
           <div className="flex flex-col items-center md:items-start">
-            <div className="flex items-center gap-2.5">
-              <LotusEmblem className="w-8 h-6 text-[#E8C482]" />
-              <span className="font-serif-display text-2xl font-semibold tracking-[0.14em] text-[#E8C482]">
-                {SALON_INFO.name}
-              </span>
+            <div className="flex items-center gap-3">
+              <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-[#D4A359]/75 shrink-0 bg-[#181012]">
+                <img
+                  src="/images/blush-logo.jpg"
+                  alt="Blush Beauty Salon logo"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="flex flex-col leading-none text-left">
+                <span className="font-logo-script text-3xl text-gold-luminous pr-1">
+                  Blush
+                </span>
+                <span className="font-royal-crest text-[10px] tracking-[0.28em] uppercase text-[#E8C482] font-semibold">
+                  Beauty Salon
+                </span>
+              </div>
             </div>
-            <p className="font-serif-display italic text-base text-[#F3D5DB] mt-2">
+            <p className="font-serif-display italic text-base text-[#F3D5DB] mt-2.5">
               “{SALON_INFO.tagline}”
             </p>
           </div>

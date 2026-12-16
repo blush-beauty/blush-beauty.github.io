@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative pt-20 sm:pt-28 pb-10 sm:pb-16 overflow-hidden bg-gradient-to-b from-[#150E10] via-[#26181B] to-[#FBF6F1]"
+      className="relative pt-24 sm:pt-32 pb-10 sm:pb-16 overflow-hidden bg-gradient-to-b from-[#150E10] via-[#26181B] to-[#FBF6F1]"
     >
       {/* Subtle champagne-gold pattern & mandala corners */}
       <div className="absolute inset-0 indian-jali-bg opacity-35 pointer-events-none" />
@@ -39,10 +39,10 @@ export default function Hero() {
               {/* Left / Main: Brand Header + Contact & Address */}
               <div className="lg:col-span-7">
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5 sm:gap-7 text-center sm:text-left">
-                  {/* Rose-Gold Ringed Logo Avatar */}
-                  <div className="shrink-0 p-[3.5px] rounded-full ig-story-ring shadow-[0_12px_28px_-10px_rgba(36,23,26,0.45)]">
+                  {/* Large Rose-Gold Ringed Logo Avatar */}
+                  <div className="shrink-0 p-[4px] rounded-full ig-story-ring shadow-[0_14px_34px_-10px_rgba(212,163,89,0.55)]">
                     <div className="p-[3px] rounded-full bg-[#FBF6F1]">
-                      <div className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full overflow-hidden bg-[#181012]">
+                      <div className="w-32 h-32 sm:w-40 sm:h-40 md:w-44 md:h-44 rounded-full overflow-hidden bg-[#181012]">
                         <img
                           src="/images/blush-logo.jpg"
                           alt="Blush Beauty Salon rose-gold emblem"
@@ -52,7 +52,7 @@ export default function Hero() {
                     </div>
                   </div>
 
-                  {/* Handle, Badge & Salon Name */}
+                  {/* Handle, Badge & Salon Name (Logo Font & Golden) */}
                   <div className="flex-1 min-w-0">
                     <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
                       <span className="text-sm sm:text-base font-semibold text-[#24171A] tracking-wide">
@@ -64,11 +64,16 @@ export default function Hero() {
                       </span>
                     </div>
 
-                    <h1 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-[0.05em] text-[#181012] mt-2 leading-[1.08]">
-                      {SALON_INFO.name}
+                    <h1 className="mt-2 leading-none" aria-label={SALON_INFO.name}>
+                      <span className="block font-logo-script text-6xl sm:text-7xl lg:text-[5.25rem] text-gold-metallic drop-shadow-[0_2px_8px_rgba(180,122,42,0.22)] pr-2">
+                        Blush
+                      </span>
+                      <span className="block font-royal-crest text-sm sm:text-base lg:text-lg tracking-[0.34em] uppercase text-gold-metallic font-semibold mt-1">
+                        Beauty Salon
+                      </span>
                     </h1>
 
-                    <p className="font-serif-display italic text-lg sm:text-xl text-[#B77B57] mt-1">
+                    <p className="font-serif-display italic text-lg sm:text-xl text-[#B77B57] mt-2">
                       “{SALON_INFO.tagline}”
                     </p>
 

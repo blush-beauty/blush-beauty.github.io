@@ -52,6 +52,26 @@ h4,
   font-family: "Cinzel", Georgia, serif;
 }
 
+.font-logo-script {
+  font-family: "Great Vibes", "Cormorant Garamond", cursive;
+}
+
+/* Rich metallic gold text for light backgrounds */
+.text-gold-metallic {
+  background: linear-gradient(135deg, #8e5a1d 0%, #c9923b 35%, #a86c25 65%, #d4a359 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Luminous champagne gold text for dark backgrounds */
+.text-gold-luminous {
+  background: linear-gradient(135deg, #f8e6bd 0%, #d4a359 45%, #f3d69b 75%, #c58d3e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 /* Subtle jaali dot-and-diamond pattern overlay in warm champagne gold */
 .indian-jali-bg {
   background-image: radial-gradient(rgba(212, 163, 89, 0.2) 1px, transparent 1px),
