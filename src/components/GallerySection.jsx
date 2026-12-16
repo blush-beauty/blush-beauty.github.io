@@ -95,7 +95,7 @@ export default function GallerySection() {
         </div>
 
         <p className="mt-5 text-center text-xs text-[#6C535A]/80 italic">
-          * Curated showcase visuals displayed for inspiration and ready to be replaced with Blush Beauty Salon’s own photography.
+          * Featuring Blush Beauty Salon’s own photography, hair artistry, and service price list.
         </p>
 
         {/* Prominent Follow Us On Instagram Button */}
