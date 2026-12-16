@@ -6,7 +6,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="py-16 sm:py-24 bg-[#F7E4E8]/40 border-y border-[#B76E79]/15 relative overflow-hidden"
+      className="py-16 sm:py-24 bg-[#F5ECE4]/75 border-y border-[#D4A359]/20 relative overflow-hidden"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -14,10 +14,10 @@ export default function AboutSection() {
           <div className="lg:col-span-5 flex justify-center">
             <div className="relative w-full max-w-sm">
               <div
-                className="absolute -inset-3 arch-frame border border-[#C69C53]/55 -translate-x-2 translate-y-2 pointer-events-none"
+                className="absolute -inset-3 arch-frame border border-[#D4A359]/60 -translate-x-2 translate-y-2 pointer-events-none"
                 aria-hidden="true"
               />
-              <div className="relative arch-frame overflow-hidden border-4 border-white shadow-[0_20px_42px_-16px_rgba(110,38,61,0.22)] aspect-[4/5] bg-[#F8EFE9]">
+              <div className="relative arch-frame overflow-hidden border-4 border-white shadow-[0_20px_42px_-16px_rgba(24,16,18,0.28)] aspect-[4/5] bg-[#181012]">
                 <img
                   src={ABOUT_INFO.image}
                   alt={ABOUT_INFO.imageAlt}
@@ -30,18 +30,18 @@ export default function AboutSection() {
 
           {/* Right: Editorial Story */}
           <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2 text-[#B76E79]">
+            <div className="inline-flex items-center gap-2 text-[#B77B57]">
               <LotusEmblem className="w-6 h-5" />
               <span className="text-[11px] uppercase tracking-[0.26em] font-medium">
                 {ABOUT_INFO.eyebrow}
               </span>
             </div>
 
-            <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#4E1829] mt-2 leading-tight">
+            <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#181012] mt-2 leading-tight">
               {ABOUT_INFO.title}
             </h2>
 
-            <div className="mt-5 space-y-4 text-sm sm:text-base text-[#6C535A] leading-relaxed">
+            <div className="mt-5 space-y-4 text-sm sm:text-base text-[#6E585B] leading-relaxed">
               {ABOUT_INFO.paragraphs.map((text, idx) => (
                 <p key={idx}>{text}</p>
               ))}
@@ -51,12 +51,12 @@ export default function AboutSection() {
               {ABOUT_INFO.pillars.map((pillar) => (
                 <div
                   key={pillar.title}
-                  className="p-4 rounded-xl bg-[#FDF8F5] border border-[#B76E79]/20 shadow-sm"
+                  className="p-4 rounded-xl bg-[#FBF6F1] border border-[#D4A359]/30 shadow-sm"
                 >
-                  <h3 className="font-serif-display text-lg font-semibold text-[#6E263D]">
+                  <h3 className="font-serif-display text-lg font-semibold text-[#181012]">
                     {pillar.title}
                   </h3>
-                  <p className="text-xs text-[#6C535A] mt-1.5 leading-relaxed">
+                  <p className="text-xs text-[#6E585B] mt-1.5 leading-relaxed">
                     {pillar.detail}
                   </p>
                 </div>

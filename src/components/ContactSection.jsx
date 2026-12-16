@@ -5,23 +5,23 @@ import { OrnamentalDivider, InstagramIcon } from "./IndianMotifs";
 
 export default function ContactSection() {
   return (
-    <section id="contact" className="py-16 sm:py-24 bg-[#FDF8F5] relative">
+    <section id="contact" className="py-16 sm:py-24 bg-[#FBF6F1] relative">
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto">
-          <span className="text-[11px] font-royal-crest uppercase tracking-[0.26em] text-[#C69C53] font-semibold">
+          <span className="text-[11px] font-royal-crest uppercase tracking-[0.26em] text-[#D4A359] font-semibold">
             Visit & Connect
           </span>
-          <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#3F1020] mt-2">
+          <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#181012] mt-2">
             Find Us & Say Hello
           </h2>
-          <p className="text-sm sm:text-base text-[#6C535A] mt-3">
+          <p className="text-sm sm:text-base text-[#6E585B] mt-3">
             Reach out directly by phone, get directions to our parlour, or follow our latest beauty inspiration on Instagram.
           </p>
           <OrnamentalDivider className="mt-5" />
         </div>
 
         {/* Contact & Location Details Card (No forms, no booking) */}
-        <div className="mt-10 bg-gradient-to-br from-[#F8EFE9] via-[#FDF8F5] to-[#F7E4E8]/70 rounded-3xl p-5 sm:p-10 border border-[#C69C53]/40 shadow-[0_18px_40px_-16px_rgba(63,16,32,0.18)]">
+        <div className="mt-10 bg-gradient-to-br from-[#F5ECE4] via-[#FBF6F1] to-[#F6E4E7]/65 rounded-3xl p-5 sm:p-10 border border-[#D4A359]/40 shadow-[0_18px_40px_-16px_rgba(24,16,18,0.16)]">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Call Now */}
             <a

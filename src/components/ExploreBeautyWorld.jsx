@@ -4,16 +4,16 @@ import { OrnamentalDivider } from "./IndianMotifs";
 
 export default function ExploreBeautyWorld() {
   return (
-    <section id="beauty-world" className="py-14 sm:py-20 bg-[#FDF8F5] relative">
+    <section id="beauty-world" className="py-14 sm:py-20 bg-[#FBF6F1] relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="text-center max-w-2xl mx-auto">
-          <span className="text-[11px] font-royal-crest uppercase tracking-[0.26em] text-[#C69C53] font-semibold">
-            Royal Story Highlights
+          <span className="text-[11px] font-royal-crest uppercase tracking-[0.26em] text-[#D4A359] font-semibold">
+            Salon Highlights
           </span>
-          <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#3F1020] mt-2">
+          <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#181012] mt-2">
             Explore Our Beauty World
           </h2>
-          <p className="text-sm sm:text-base text-[#6C535A] mt-3">
+          <p className="text-sm sm:text-base text-[#6E585B] mt-3">
             Tap through our signature beauty rituals—crafted to celebrate your natural glow for weddings, festivities, and everyday elegance.
           </p>
           <OrnamentalDivider className="mt-5" />

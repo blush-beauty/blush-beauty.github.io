@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 :root {
-  --bg-ivory: #fff9f5;
-  --bg-cream: #fdf0ea;
-  --bg-blush: #fde8ee;
-  --blush-soft: #f5b8ca;
-  --rose-gold: #c2185b;
-  --rose-gold-light: #e05688;
-  --royal-gold: #d4af37;
-  --royal-gold-soft: #f3d078;
-  --maroon: #7a1038;
-  --maroon-deep: #4a0820;
-  --text-ink: #2b111b;
-  --text-muted: #694150;
+  --bg-ivory: #fbf6f1;
+  --bg-cream: #f5ece4;
+  --bg-blush: #f6e4e7;
+  --blush-soft: #e6bcc3;
+  --rose-gold: #c87a82;
+  --rose-gold-light: #dfa0a6;
+  --royal-gold: #d4a359;
+  --royal-gold-soft: #e8c482;
+  --maroon: #26181b;
+  --maroon-deep: #150e10;
+  --text-ink: #24171a;
+  --text-muted: #6e585b;
 }
 
 *,
@@ -52,17 +52,17 @@ h4,
   font-family: "Cinzel", Georgia, serif;
 }
 
-/* Subtle Indian jaali dot-and-diamond pattern overlay */
+/* Subtle jaali dot-and-diamond pattern overlay in warm champagne gold */
 .indian-jali-bg {
-  background-image: radial-gradient(rgba(198, 156, 83, 0.16) 1px, transparent 1px),
-    radial-gradient(rgba(110, 38, 61, 0.08) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(212, 163, 89, 0.2) 1px, transparent 1px),
+    radial-gradient(rgba(200, 122, 130, 0.1) 1px, transparent 1px);
   background-size: 28px 28px;
   background-position: 0 0, 14px 14px;
 }
 
-/* Vibrant Royal Instagram story ring gradient in luminous gold, rani pink & royal maroon */
+/* Luminous Champagne Gold, Rose-Gold & Espresso Instagram story ring */
 .ig-story-ring {
-  background: linear-gradient(135deg, #f3d078 0%, #d4af37 32%, #d81b60 68%, #5b0e2d 100%);
+  background: linear-gradient(135deg, #e8c482 0%, #d4a359 35%, #c87a82 70%, #26181b 100%);
 }
 
 /* Royal Gold hairline border */

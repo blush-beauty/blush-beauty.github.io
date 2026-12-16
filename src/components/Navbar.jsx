@@ -26,23 +26,29 @@ export default function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-40 transition-all duration-300 ${
         scrolled
-          ? "bg-[#FDF8F5]/95 backdrop-blur-md shadow-[0_6px_24px_-12px_rgba(63,16,32,0.22)] border-b border-[#C69C53]/35"
-          : "bg-[#FDF8F5]/90 backdrop-blur-sm border-b border-[#C69C53]/20"
+          ? "bg-[#181012]/95 backdrop-blur-md shadow-[0_8px_28px_-12px_rgba(0,0,0,0.6)] border-b border-[#D4A359]/35"
+          : "bg-[#181012]/90 backdrop-blur-sm border-b border-[#D4A359]/25"
       }`}
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
         {/* Brand */}
         <a
           href="#home"
-          className="flex items-center gap-2.5 group focus:outline-none"
+          className="flex items-center gap-3 group focus:outline-none"
           aria-label={SALON_INFO.name}
         >
-          <LotusEmblem className="w-8 h-6 text-[#6E263D] group-hover:text-[#B76E79] transition-colors" />
+          <div className="w-10 h-10 rounded-full overflow-hidden border border-[#D4A359]/60 shadow-sm shrink-0 bg-[#24171A]">
+            <img
+              src="/images/blush-logo.jpg"
+              alt="Blush Beauty Salon logo"
+              className="w-full h-full object-cover"
+            />
+          </div>
           <div className="flex flex-col leading-none">
-            <span className="font-serif-display text-lg sm:text-xl font-semibold tracking-[0.14em] text-[#4E1829]">
+            <span className="font-serif-display text-lg sm:text-xl font-semibold tracking-[0.16em] text-[#E8C482]">
               BLUSH
             </span>
-            <span className="text-[9px] sm:text-[10px] tracking-[0.28em] uppercase text-[#B76E79] font-medium mt-0.5">
+            <span className="text-[9px] sm:text-[10px] tracking-[0.28em] uppercase text-[#F3D5DB]/85 font-medium mt-0.5">
               Beauty Salon
             </span>
           </div>
@@ -54,7 +60,7 @@ export default function Navbar() {
             <a
               key={item.href}
               href={item.href}
-              className="whitespace-nowrap text-xs uppercase tracking-[0.16em] font-medium text-[#2C1D21]/80 hover:text-[#6E263D] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-[#B76E79] hover:after:w-full after:transition-all after:duration-300"
+              className="whitespace-nowrap text-xs uppercase tracking-[0.16em] font-medium text-[#FBF6F1]/85 hover:text-[#E8C482] transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[1.5px] after:bg-[#D4A359] hover:after:w-full after:transition-all after:duration-300"
             >
               {item.label}
             </a>
@@ -67,17 +73,17 @@ export default function Navbar() {
             href={SALON_INFO.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#F7E4E8] hover:bg-[#ECCAD2] text-[#6E263D] text-xs font-medium tracking-wide border border-[#B76E79]/30 transition-all"
+            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-[#26181B] hover:bg-[#342226] text-[#E8C482] text-xs font-medium tracking-wide border border-[#D4A359]/45 transition-all"
             aria-label="Follow Blush Beauty Salon on Instagram"
           >
-            <InstagramIcon className="w-3.5 h-3.5" />
+            <InstagramIcon className="w-3.5 h-3.5 text-[#E8C482]" />
             <span className="hidden sm:inline">{SALON_INFO.instagramHandle}</span>
           </a>
 
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="lg:hidden p-2 rounded-full text-[#6E263D] hover:bg-[#F7E4E8] transition-colors"
+            className="lg:hidden p-2 rounded-full text-[#E8C482] hover:bg-[#26181B] transition-colors"
             aria-label={mobileOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileOpen}
           >
@@ -88,14 +94,14 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden bg-[#FDF8F5] border-t border-[#B76E79]/20 px-6 py-5 shadow-lg animate-fade-up">
+        <div className="lg:hidden bg-[#181012] border-t border-[#D4A359]/25 px-6 py-5 shadow-lg animate-fade-up">
           <nav className="flex flex-col gap-3" aria-label="Mobile Navigation">
             {NAV_LINKS.map((item) => (
               <a
                 key={item.href}
                 href={item.href}
                 onClick={() => setMobileOpen(false)}
-                className="py-2 text-sm uppercase tracking-[0.16em] text-[#2C1D21] hover:text-[#6E263D] border-b border-[#B76E79]/10 last:border-none"
+                className="py-2 text-sm uppercase tracking-[0.16em] text-[#FBF6F1] hover:text-[#E8C482] border-b border-[#D4A359]/15 last:border-none"
               >
                 {item.label}
               </a>

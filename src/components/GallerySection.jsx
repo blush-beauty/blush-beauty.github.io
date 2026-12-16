@@ -41,19 +41,19 @@ export default function GallerySection() {
   const activeItem = selectedIndex !== null ? GALLERY_ITEMS[selectedIndex] : null;
 
   return (
-    <section id="gallery" className="py-16 sm:py-24 bg-[#FDF8F5] relative">
+    <section id="gallery" className="py-16 sm:py-24 bg-[#FBF6F1] relative">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         {/* Instagram-Style Header */}
         <div className="text-center max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#F7E4E8]/85 text-[#3F1020] text-[11px] font-royal-crest uppercase tracking-[0.2em] font-semibold border border-[#C69C53]/40">
-            <InstagramIcon className="w-3.5 h-3.5 text-[#C69C53]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#181012] text-[#E8C482] text-[11px] font-royal-crest uppercase tracking-[0.2em] font-semibold border border-[#D4A359]/45">
+            <InstagramIcon className="w-3.5 h-3.5 text-[#E8C482]" />
             <span>{SALON_INFO.instagramHandle}</span>
           </div>
-          <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#3F1020] mt-3">
+          <h2 className="font-serif-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#181012] mt-3">
             Beauty Gallery
           </h2>
-          <p className="text-sm sm:text-base text-[#6C535A] mt-3">
-            A visual moodboard of bridal elegance, floral hairstyles, luminous makeup, and soothing beauty rituals. Click any photo to view it up close.
+          <p className="text-sm sm:text-base text-[#6E585B] mt-3">
+            A visual moodboard of our salon studio, signature hairstyles, bridal elegance, and soothing beauty rituals. Click any photo to view it up close.
           </p>
           <OrnamentalDivider className="mt-5" />
         </div>
@@ -94,8 +94,8 @@ export default function GallerySection() {
           ))}
         </div>
 
-        <p className="mt-5 text-center text-xs text-[#6C535A]/80 italic">
-          * Featuring Blush Beauty Salon’s own photography, hair artistry, and service price list.
+        <p className="mt-5 text-center text-xs text-[#6E585B]/85 italic">
+          * Featuring Blush Beauty Salon’s own photography, salon interiors, and hair artistry.
         </p>
 
         {/* Prominent Follow Us On Instagram Button */}
@@ -104,9 +104,9 @@ export default function GallerySection() {
             href={SALON_INFO.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#5B0E2D] via-[#AD1457] to-[#D81B60] hover:opacity-95 text-white text-xs sm:text-sm uppercase tracking-[0.2em] font-semibold border border-[#F3D078]/70 shadow-[0_16px_34px_-12px_rgba(173,20,87,0.65)] hover:-translate-y-0.5 transition-all"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-[#181012] via-[#2A1B1F] to-[#181012] hover:opacity-95 text-[#E8C482] text-xs sm:text-sm uppercase tracking-[0.2em] font-semibold border border-[#D4A359]/70 shadow-[0_16px_34px_-12px_rgba(24,16,18,0.65)] hover:-translate-y-0.5 transition-all"
           >
-            <InstagramIcon className="w-5 h-5" />
+            <InstagramIcon className="w-5 h-5 text-[#E8C482]" />
             <span>FOLLOW US ON INSTAGRAM</span>
           </a>
         </div>
