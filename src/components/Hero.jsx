@@ -64,11 +64,11 @@ export default function Hero() {
                       </span>
                     </div>
 
-                    <h1 className="mt-2 leading-none" aria-label={SALON_INFO.name}>
-                      <span className="block font-logo-script text-6xl sm:text-7xl lg:text-[5.25rem] text-gold-metallic drop-shadow-[0_2px_8px_rgba(180,122,42,0.22)] pr-2">
+                    <h1 className="mt-2" aria-label={SALON_INFO.name}>
+                      <span className="block font-logo-script text-6xl sm:text-7xl lg:text-[5.25rem] text-gold-metallic px-1 pt-1">
                         Blush
                       </span>
-                      <span className="block font-royal-crest text-sm sm:text-base lg:text-lg tracking-[0.34em] uppercase text-gold-metallic font-semibold mt-1">
+                      <span className="block font-royal-crest text-sm sm:text-base lg:text-lg tracking-[0.34em] uppercase text-gold-metallic font-semibold -mt-1">
                         Beauty Salon
                       </span>
                     </h1>

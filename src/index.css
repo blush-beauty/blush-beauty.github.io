@@ -54,22 +54,20 @@ h4,
 
 .font-logo-script {
   font-family: "Great Vibes", "Cormorant Garamond", cursive;
+  font-weight: 400;
+  line-height: 1.25;
 }
 
-/* Rich metallic gold text for light backgrounds */
+/* Rich metallic gold text for light backgrounds (solid fallback-safe color + warm gold sheen) */
 .text-gold-metallic {
-  background: linear-gradient(135deg, #8e5a1d 0%, #c9923b 35%, #a86c25 65%, #d4a359 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #9a6621;
+  text-shadow: 0 1px 0 rgba(246, 226, 179, 0.65), 0 3px 10px rgba(180, 122, 42, 0.22);
 }
 
 /* Luminous champagne gold text for dark backgrounds */
 .text-gold-luminous {
-  background: linear-gradient(135deg, #f8e6bd 0%, #d4a359 45%, #f3d69b 75%, #c58d3e 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #ebd094;
+  text-shadow: 0 2px 10px rgba(212, 163, 89, 0.35);
 }
 
 /* Subtle jaali dot-and-diamond pattern overlay in warm champagne gold */

@@ -19,10 +19,10 @@ export default function Footer() {
                 />
               </div>
               <div className="flex flex-col leading-none text-left">
-                <span className="font-logo-script text-3xl text-gold-luminous pr-1">
+                <span className="font-logo-script text-3xl text-gold-luminous px-1 leading-[1.15]">
                   Blush
                 </span>
-                <span className="font-royal-crest text-[10px] tracking-[0.28em] uppercase text-[#E8C482] font-semibold">
+                <span className="font-royal-crest text-[10px] tracking-[0.28em] uppercase text-[#E8C482] font-semibold -mt-0.5">
                   Beauty Salon
                 </span>
               </div>

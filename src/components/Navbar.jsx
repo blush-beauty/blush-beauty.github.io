@@ -45,10 +45,10 @@ export default function Navbar() {
             />
           </div>
           <div className="flex flex-col leading-none">
-            <span className="font-logo-script text-3xl sm:text-4xl text-gold-luminous drop-shadow-[0_2px_6px_rgba(0,0,0,0.5)] pr-1">
+            <span className="font-logo-script text-3xl sm:text-4xl text-gold-luminous px-1 leading-[1.15]">
               Blush
             </span>
-            <span className="font-royal-crest text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#E8C482] font-semibold -mt-0.5">
+            <span className="font-royal-crest text-[9px] sm:text-[10px] tracking-[0.3em] uppercase text-[#E8C482] font-semibold -mt-1">
               Beauty Salon
             </span>
           </div>
