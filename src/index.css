@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+:root {
+  --bg-ivory: #fff9f5;
+  --bg-cream: #fdf0ea;
+  --bg-blush: #fde8ee;
+  --blush-soft: #f5b8ca;
+  --rose-gold: #c2185b;
+  --rose-gold-light: #e05688;
+  --royal-gold: #d4af37;
+  --royal-gold-soft: #f3d078;
+  --maroon: #7a1038;
+  --maroon-deep: #4a0820;
+  --text-ink: #2b111b;
+  --text-muted: #694150;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-ivory);
+  color: var(--text-ink);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+.font-royal-title {
+  font-family: "Cinzel Decorative", "Cinzel", Georgia, serif;
+}
+
+h3,
+h4,
+.font-serif-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-royal-crest {
+  font-family: "Cinzel", Georgia, serif;
+}
+
+/* Subtle Indian jaali dot-and-diamond pattern overlay */
+.indian-jali-bg {
+  background-image: radial-gradient(rgba(198, 156, 83, 0.16) 1px, transparent 1px),
+    radial-gradient(rgba(110, 38, 61, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+/* Vibrant Royal Instagram story ring gradient in luminous gold, rani pink & royal maroon */
+.ig-story-ring {
+  background: linear-gradient(135deg, #f3d078 0%, #d4af37 32%, #d81b60 68%, #5b0e2d 100%);
+}
+
+/* Royal Gold hairline border */
+.royal-gold-border {
+  border: 1px solid rgba(198, 156, 83, 0.42);
+}
+
+/* Indian Mughal-inspired Jharokha arch top */
+.arch-frame {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+/* Smooth fade-in-up animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Hide scrollbars on horizontal mobile highlight strip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rose-gold-light);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--maroon);
+}
